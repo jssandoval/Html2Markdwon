@@ -1,12 +1,13 @@
 # Para ejecutar
 
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+### python -m venv .venv
+
+### source .venv/bin/activate
+### pip install -r requirements.txt
 
 
 
-web_to_markdown.py
+## web_to_markdown.py
 Descarga páginas web y las convierte a Markdown, con traducción opcional vía Claude AI.
 
 Instalación de dependencias:
@@ -52,7 +53,7 @@ Instalación de dependencias:
 
 
 
-Crawl a base URL and all sub-URLs beneath it, then save to a JSON file.
+## Crawl a base URL and all sub-URLs beneath it, then save to a JSON file.
 
 Usage:
     python crawl_urls.py <url> [--output <filename>] [--label-prefix <prefix>]

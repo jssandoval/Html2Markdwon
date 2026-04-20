@@ -1,0 +1,13 @@
+[
+    {"url": "https://nextjs.org/learn/react-foundations" , "label": "Cap00"},
+    {"url": "https://nextjs.org/learn/react-foundations/what-is-react-and-nextjs", "label": "Cap01"},
+    {"url": "https://nextjs.org/learn/react-foundations/rendering-ui", "label": "Cap02"},
+    {"url": "https://nextjs.org/learn/react-foundations/updating-ui-with-javascript", "label": "Cap03"},
+    {"url": "https://nextjs.org/learn/react-foundations/getting-started-with-react", "label": "Cap04"},
+    {"url": "https://nextjs.org/learn/react-foundations/building-ui-with-components", "label": "Cap05"},
+    {"url": "https://nextjs.org/learn/react-foundations/displaying-data-with-props", "label": "Cap06"},
+    {"url": "https://nextjs.org/learn/react-foundations/updating-state", "label": "Cap07"},
+    {"url": "https://nextjs.org/learn/react-foundations/from-react-to-nextjs", "label": "Cap08"},
+    {"url": "https://nextjs.org/learn/react-foundations/installation", "label": "Cap09"},
+    {"url": "https://nextjs.org/learn/react-foundations/server-and-client-components", "label": "Cap10"}
+]

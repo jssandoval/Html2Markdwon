@@ -159,13 +159,20 @@ def load_json_urls(json_path: str) -> list[str]:
     urls = []
     for item in data:
         if isinstance(item, str):
-            urls.append(item.strip())
+            urls.append({"url": item.strip(), "label": None})
         elif isinstance(item, dict) and "url" in item:
-            urls.append(item["url"].strip())
+            urls.append({
+                "url": item["url"].strip(),
+                "label": item.get("label")
+            })
         else:
             print(f"  ⚠️  Entrada ignorada en JSON (formato inválido): {item}")
 
-    valid = [u for u in urls if urlparse(u).scheme and urlparse(u).netloc]
+    # valid = [u for u in urls if urlparse(u).scheme and urlparse(u).netloc]
+    valid = [
+        u for u in urls
+        if urlparse(u["url"]).scheme and urlparse(u["url"]).netloc
+    ]
     skipped = len(urls) - len(valid)
     if skipped:
         print(f"  ⚠️  {skipped} URL(s) ignoradas por formato inválido")
@@ -263,7 +270,8 @@ class WebToMarkdown:
         """
         self.base_url = normalize_url(base_url) if base_url else None
         self.base_domain = urlparse(base_url).netloc if base_url else None
-        self.fixed_urls = [normalize_url(u) for u in (fixed_urls or [])]
+        # self.fixed_urls = [normalize_url(u) for u in (fixed_urls or [])]
+        self.fixed_urls = fixed_urls or []
         self.output_dir = Path(output_dir)
         self.images_dir = self.output_dir / "imagenes"
         self.max_pages = max_pages
@@ -409,7 +417,7 @@ class WebToMarkdown:
 
         return title, clean_markdown(markdown)
 
-    def page_to_file(self, url: str, recursive: bool = True):
+    def page_to_file(self, url: str, recursive: bool = True, label: str | None = None):
         """
         Descarga una página y la guarda como .md.
         recursive=True  → retorna links encontrados (para crawl)
@@ -447,7 +455,10 @@ class WebToMarkdown:
                 self.translation_failed.append(url)
 
         # Construye el archivo
-        filename = url_to_filename(url, self.base_url or url)
+        # filename = url_to_filename(url, self.base_url or url)
+        # filename = f"{label}.md" if label else url_to_filename(url, self.base_url or url)
+        base_name = url_to_filename(url, self.base_url or url).replace(".md", "")
+        filename = f"{label}-{base_name}.md" if label else f"{base_name}.md"
         filepath = self.output_dir / filename
 
         mode_label = "crawl" if recursive else "json"
@@ -507,12 +518,15 @@ class WebToMarkdown:
         print(f"📋  MODO JSON (sin subpáginas): {len(self.fixed_urls)} URLs")
         print(f"{'═'*50}")
 
-        for url in self.fixed_urls:
+        # for url in self.fixed_urls:
+        for item in self.fixed_urls:
+            url = item["url"]
+            label = item.get("label")            
             if url in self.visited:
                 print(f"\n  ⏩ Ya descargada (crawl): {url}")
                 continue
             self.visited.add(url)
-            self.page_to_file(url, recursive=False)
+            self.page_to_file(url, recursive=False, label=label)
 
             if self.delay > 0:
                 time.sleep(self.delay)

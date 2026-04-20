@@ -1,0 +1,146 @@
+[
+  {
+    "url": "https://nextjs.org/learn/seo",
+    "label": "Cap01"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/amp",
+    "label": "Cap02"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/canonical",
+    "label": "Cap03"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/cls",
+    "label": "Cap04"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/crawling-and-indexing",
+    "label": "Cap05"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/crawling-and-indexing/robots-txt",
+    "label": "Cap06"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/custom-reporting",
+    "label": "Cap07"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/data-studio",
+    "label": "Cap08"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/dynamic-import-components",
+    "label": "Cap09"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/dynamic-imports",
+    "label": "Cap10"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/fid",
+    "label": "Cap11"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/fonts",
+    "label": "Cap12"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/images",
+    "label": "Cap13"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/importance-of-seo",
+    "label": "Cap14"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/improve",
+    "label": "Cap15"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/lcp",
+    "label": "Cap16"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/lighthouse",
+    "label": "Cap17"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/metadata",
+    "label": "Cap18"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/metatags",
+    "label": "Cap19"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/monitor",
+    "label": "Cap20"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/next-steps",
+    "label": "Cap21"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/nextjs-speed-insights",
+    "label": "Cap22"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/on-page-seo",
+    "label": "Cap23"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/other-tools",
+    "label": "Cap24"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/rendering-and-ranking",
+    "label": "Cap25"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/rendering-strategies",
+    "label": "Cap26"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/robots-txt",
+    "label": "Cap27"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/search-systems",
+    "label": "Cap28"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/seo-impact",
+    "label": "Cap29"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/status-codes",
+    "label": "Cap30"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/third-party-scripts",
+    "label": "Cap31"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/url-structure",
+    "label": "Cap32"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/vitals-overview",
+    "label": "Cap33"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/web-performance",
+    "label": "Cap34"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/webcrawlers",
+    "label": "Cap35"
+  },
+  {
+    "url": "https://nextjs.org/learn/seo/xml-sitemaps",
+    "label": "Cap36"
+  }
+]

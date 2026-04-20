@@ -1,0 +1,194 @@
+[
+  {
+    "url": "https://nextjs.org/learn/pages-router",
+    "label": "Cap01"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/api-routes",
+    "label": "Cap02"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/api-routes-api-routes-details",
+    "label": "Cap03"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/api-routes-creating-api-routes",
+    "label": "Cap04"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/api-routes-setup",
+    "label": "Cap05"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css",
+    "label": "Cap06"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-assets",
+    "label": "Cap07"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-css-styling",
+    "label": "Cap08"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-global-styles",
+    "label": "Cap09"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-layout-component",
+    "label": "Cap10"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-metadata",
+    "label": "Cap11"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-polishing-layout",
+    "label": "Cap12"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-setup",
+    "label": "Cap13"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-styling-tips",
+    "label": "Cap14"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/assets-metadata-css-third-party-javascript",
+    "label": "Cap15"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/create-nextjs-app-editing-the-page",
+    "label": "Cap16"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/create-nextjs-app-setup",
+    "label": "Cap17"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/create-nextjs-app-welcome-to-nextjs",
+    "label": "Cap18"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching",
+    "label": "Cap19"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching-blog-data",
+    "label": "Cap20"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching-getstaticprops-details",
+    "label": "Cap21"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching-implement-getstaticprops",
+    "label": "Cap22"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching-pre-rendering",
+    "label": "Cap23"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching-request-time",
+    "label": "Cap24"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching-setup",
+    "label": "Cap25"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching-two-forms",
+    "label": "Cap26"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/data-fetching-with-data",
+    "label": "Cap27"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/deploying-nextjs-app",
+    "label": "Cap28"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/deploying-nextjs-app-deploy",
+    "label": "Cap29"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/deploying-nextjs-app-github",
+    "label": "Cap30"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/deploying-nextjs-app-other-hosting-options",
+    "label": "Cap31"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/deploying-nextjs-app-platform-details",
+    "label": "Cap32"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/deploying-nextjs-app-setup",
+    "label": "Cap33"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes",
+    "label": "Cap34"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes-dynamic-routes-details",
+    "label": "Cap35"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes-implement-getstaticpaths",
+    "label": "Cap36"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes-implement-getstaticprops",
+    "label": "Cap37"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes-page-path-external-data",
+    "label": "Cap38"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes-polishing-index-page",
+    "label": "Cap39"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes-polishing-post-page",
+    "label": "Cap40"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes-render-markdown",
+    "label": "Cap41"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/dynamic-routes-setup",
+    "label": "Cap42"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/navigate-between-pages",
+    "label": "Cap43"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/navigate-between-pages-client-side",
+    "label": "Cap44"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/navigate-between-pages-link-component",
+    "label": "Cap45"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/navigate-between-pages-pages-in-nextjs",
+    "label": "Cap46"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/navigate-between-pages-setup",
+    "label": "Cap47"
+  },
+  {
+    "url": "https://nextjs.org/learn/pages-router/next-steps",
+    "label": "Cap48"
+  }
+]

@@ -1,0 +1,42 @@
+# Pages Router: Dynamic Routes | Next.js
+
+> **URL original:** https://nextjs.org/learn/pages-router/dynamic-routes  
+> **Modo:** json  
+> **Idioma:** EN (original)
+
+---
+
+28
+
+Chapter 28
+
+# Dynamic Routes
+
+We’ve populated the index page with the blog data, but we still haven’t created individual blog pages yet (here’s the [desired result](https://next-learn-starter.vercel.app/)). We want the URL for these pages to depend on the blog data, which means we need to use [dynamic routes](/docs/routing/dynamic-routes).
+
+### What You’ll Learn in This Lesson
+
+In this lesson, you’ll learn:
+
+- How to statically generate pages with [dynamic routes](/docs/routing/dynamic-routes) using [`getStaticPaths`](/docs/basic-features/data-fetching#getstaticpaths-static-generation).
+- How to write [`getStaticProps`](/docs/basic-features/data-fetching#getstaticprops-static-generation) to fetch the data for each blog post.
+- How to render markdown using [`remark`](https://github.com/remarkjs/remark).
+- How to pretty-print date strings.
+- How to link to a page with [dynamic routes](/docs/routing/dynamic-routes).
+- Some useful information on [dynamic routes](/docs/routing/dynamic-routes).
+
+28
+
+## You've Completed Chapter 28
+
+Next Up
+
+29: Set up
+
+[Start Chapter 29](/learn/pages-router/dynamic-routes-setup)
+
+Was this helpful?
+
+supported.
+
+Send

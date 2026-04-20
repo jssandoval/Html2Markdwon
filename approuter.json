@@ -1,0 +1,18 @@
+[
+    {"url": "https://nextjs.org/learn/dashboard-app" , "label": "Cap00"},
+    {"url": "https://nextjs.org/learn/dashboard-app/getting-started", "label": "Cap01"},
+    {"url": "https://nextjs.org/learn/dashboard-app/css-styling", "label": "Cap02"},
+    {"url": "https://nextjs.org/learn/dashboard-app/optimizing-fonts-images", "label": "Cap03"},
+    {"url": "https://nextjs.org/learn/dashboard-app/creating-layouts-and-pages", "label": "Cap04"},
+    {"url": "https://nextjs.org/learn/dashboard-app/navigating-between-pages", "label": "Cap05"},
+    {"url": "https://nextjs.org/learn/dashboard-app/setting-up-your-database", "label": "Cap06"},
+    {"url": "https://nextjs.org/learn/dashboard-app/fetching-data", "label": "Cap07"},
+    {"url": "https://nextjs.org/learn/dashboard-app/static-and-dynamic-rendering", "label": "Cap08"},
+    {"url": "https://nextjs.org/learn/dashboard-app/streaming", "label": "Cap09"},
+    {"url": "https://nextjs.org/learn/dashboard-app/adding-search-and-pagination", "label": "Cap10"},
+    {"url": "https://nextjs.org/learn/dashboard-app/mutating-data", "label": "Cap11"},
+    {"url": "https://nextjs.org/learn/dashboard-app/error-handling", "label": "Cap12"},
+    {"url": "https://nextjs.org/learn/dashboard-app/improving-accessibility", "label": "Cap13"},
+    {"url": "https://nextjs.org/learn/dashboard-app/adding-authentication", "label": "Cap14"},
+    {"url": "https://nextjs.org/learn/dashboard-app/adding-metadata", "label": "Cap15"}
+]
